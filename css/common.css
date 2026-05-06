@@ -1,0 +1,16 @@
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.gallery li {
+  flex: 1;
+}
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
